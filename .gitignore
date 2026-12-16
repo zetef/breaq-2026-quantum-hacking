@@ -1,0 +1,10 @@
+# Secretele statiilor nu intra in repo (vezi secrets.example.h din fiecare sketch)
+secrets.h
+
+build/
+*.bin
+*.elf
+*.hex
+*.map
+__pycache__/
+.vscode/
